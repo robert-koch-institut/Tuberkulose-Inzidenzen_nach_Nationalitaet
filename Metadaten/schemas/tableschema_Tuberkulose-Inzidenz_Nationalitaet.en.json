@@ -540,7 +540,7 @@
     {
       "name": "CIR_WHO",
       "type": "number",
-      "description": "Tuberculosis incidence per 100,000 population in the country of nationality. For period = `one`, values correspond to the official annual WHO incidence estimates (corresponds to the variable `e_inc_100k` in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For period = `five` and period = `ten`, rolling averages were calculated by the authors from the corresponding WHO annual case estimates and population data. For reuse of WHO data, please follow WHO  [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No Data. ",
+      "description": "Tuberculosis incidence per 100,000 population in the country of nationality. For period = `one`, values correspond to the official annual WHO incidence estimates (corresponds to the variable e_inc_100k in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For period = `five` and period = `ten`, rolling averages were calculated by the authors from the corresponding WHO annual case estimates and population data. For reuse of WHO data, please follow WHO  [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No Data. ",
       "missingValues": [
         "",
         "NA"
@@ -552,7 +552,7 @@
     {
       "name": "CIR_WHO_lower",
       "type": "number",
-      "description": "Lower bound of the Uncertainty interval for the WHO estimates of tuberculosis incidence for single-year values (period = `one`). The values correspond to those reported by the WHO (corresponds to the variable `e_inc_100k_lo` in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For reuse of WHO data, please follow WHO  [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No Data. ",
+      "description": "Lower bound of the Uncertainty interval for the WHO estimates of tuberculosis incidence for single-year values (period = `one`). The values correspond to those reported by the WHO (corresponds to the variable e_inc_100k_lo in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For reuse of WHO data, please follow WHO  [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No Data. ",
       "missingValues": [
         "",
         "NA"
@@ -561,7 +561,7 @@
     {
       "name": "CIR_WHO_upper",
       "type": "number",
-      "description": "Upper bound of the Uncertainty interval for the WHO estimates of tuberculosis incidence for single-year values (period = `one`). The values correspond to those reported by the WHO (corresponds to the variable `e_inc_100k_hi` in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For reuse of WHO data, please follow WHO  [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No data. ",
+      "description": "Upper bound of the Uncertainty interval for the WHO estimates of tuberculosis incidence for single-year values (period = `one`). The values correspond to those reported by the WHO (corresponds to the variable e_inc_100k_hi in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For reuse of WHO data, please follow WHO  [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No data. ",
       "missingValues": [
         "",
         "NA"
@@ -570,7 +570,7 @@
     {
       "name": "rr_WHO",
       "type": "number",
-      "description": "Estimated proportion (%) of rifampicin-resistant and multidrug-resistant tuberculosis (RR/MDR-TB) among new and relapse tuberculosis cases in the country of nationality. For period = `one`, values correspond to the official annual WHO estimates (corresponds to the variable `e_rr_pct_new` in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For period = `five` and period = `ten`, rolling averages were calculated by the authors from the corresponding annual WHO estimates. For reuse of WHO data, please follow WHO [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No data. ",
+      "description": "Estimated proportion (%) of rifampicin-resistant and multidrug-resistant tuberculosis (RR/MDR-TB) among new and relapse tuberculosis cases in the country of nationality. For period = `one`, values correspond to the official annual WHO estimates (corresponds to the variable e_rr_pct_new in the [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). For period = `five` and period = `ten`, rolling averages were calculated by the authors from the corresponding annual WHO estimates. For reuse of WHO data, please follow WHO [terms & conditions](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions). `NA`: No data. ",
       "missingValues": [
         "",
         "NA"

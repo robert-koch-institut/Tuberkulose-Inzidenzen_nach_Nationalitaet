@@ -540,7 +540,7 @@
     {
       "name": "CIR_WHO",
       "type": "number",
-      "description": "Tuberkulose-Inzidenz pro 100.000 Einwohner im Herkunftsland der jeweiligen Staatsangehörigkeit. Für period = `one` entsprechen die Werte den offiziellen jährlichen WHO-Inzidenzschätzungen (entspricht der Variable `e_inc_100k` im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für period = `five` und period = `ten` wurden gleitende Mittelwerte von den Autoren auf Basis der entsprechenden jährlichen WHO-Fallschätzungen und Bevölkerungsdaten berechnet. Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
+      "description": "Tuberkulose-Inzidenz pro 100.000 Einwohner im Herkunftsland der jeweiligen Staatsangehörigkeit. Für period = `one` entsprechen die Werte den offiziellen jährlichen WHO-Inzidenzschätzungen (entspricht der Variable e_inc_100k im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für period = `five` und period = `ten` wurden gleitende Mittelwerte von den Autoren auf Basis der entsprechenden jährlichen WHO-Fallschätzungen und Bevölkerungsdaten berechnet. Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
       "missingValues": [
         "",
         "NA"
@@ -552,7 +552,7 @@
     {
       "name": "CIR_WHO_lower",
       "type": "number",
-      "description": "Untere Grenze des Unsicherheitsintervals der WHO-Inzidenz-Schätzungen für die die Einjahreswerte (period = `one`). Entsprechen der Angaben der WHO (entspricht der Variable `e_inc_100k_lo` im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
+      "description": "Untere Grenze des Unsicherheitsintervals der WHO-Inzidenz-Schätzungen für die die Einjahreswerte (period = `one`). Entsprechen der Angaben der WHO (entspricht der Variable e_inc_100k_lo im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
       "missingValues": [
         "",
         "NA"
@@ -561,7 +561,7 @@
     {
       "name": "CIR_WHO_upper",
       "type": "number",
-      "description": "Obere Grenze des Unsicherheitsintervals der WHO-Inzidenz-Schätzungen für die die Einjahreswerte (period = `one`). Entsprechen der Angaben der WHO (entspricht der Variable `e_inc_100k_hi` im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
+      "description": "Obere Grenze des Unsicherheitsintervals der WHO-Inzidenz-Schätzungen für die die Einjahreswerte (period = `one`). Entsprechen der Angaben der WHO (entspricht der Variable e_inc_100k_hi im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
       "missingValues": [
         "",
         "NA"
@@ -570,7 +570,7 @@
     {
       "name": "rr_WHO",
       "type": "number",
-      "description": "Geschätzter Anteil (%) der Rifampicin-/Multidrug-resistenten Tuberkulose (RR/MDR-TB) unter neuen und rezidivierenden Tuberkulosefällen im Herkunftsland der jeweiligen Staatsangehörigkeit. Für period = `one` entsprechen die Werte den offiziellen jährlichen WHO-Schätzungen  (entspricht der Variable `e_rr_pct_new` im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für period = `five` und period = `ten` wurden gleitende Mittelwerte von den Autoren aus den entsprechenden jährlichen WHO-Schätzungen berechnet. Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
+      "description": "Geschätzter Anteil (%) der Rifampicin-/Multidrug-resistenten Tuberkulose (RR/MDR-TB) unter neuen und rezidivierenden Tuberkulosefällen im Herkunftsland der jeweiligen Staatsangehörigkeit. Für period = `one` entsprechen die Werte den offiziellen jährlichen WHO-Schätzungen  (entspricht der Variable e_rr_pct_new im [Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data)). Für period = `five` und period = `ten` wurden gleitende Mittelwerte von den Autoren aus den entsprechenden jährlichen WHO-Schätzungen berechnet. Für die Weiterverwendung von WHO-Daten beachten Sie bitte die [Nutzungsbedingungen](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) der WHO. `NA`: Keine Daten. ",
       "missingValues": [
         "",
         "NA"
