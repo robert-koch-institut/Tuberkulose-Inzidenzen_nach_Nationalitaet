@@ -3,7 +3,7 @@
     {
       "name": "year",
       "type": "integer",
-      "description": "Reporting year/End year of the displayed incidence estimate or rolling average (e.g., Year = 2024 refers to the 2020–2024 five-year rolling average when period = `five`).",
+      "description": "Reporting year/End year of the displayed incidence estimate or rolling average (e.g., year = `2024` refers to the 2020–2024 five-year rolling average when period = `five`).",
       "missingValues": [
         ""
       ],

@@ -3,7 +3,7 @@
     {
       "name": "year",
       "type": "integer",
-      "description": "Meldejahr bzw. Endjahr der dargestellten Inzidenz bzw. des gleitenden Mittelwerts (z. B. bezieht sich Year = 2024 bei period = `five` auf den Zeitraum 2020–2024).",
+      "description": "Meldejahr bzw. Endjahr der dargestellten Inzidenz bzw. des gleitenden Mittelwerts (z. B. bezieht sich year = `2024` bei period = `five` auf den Zeitraum 2020–2024).",
       "missingValues": [
         ""
       ],
