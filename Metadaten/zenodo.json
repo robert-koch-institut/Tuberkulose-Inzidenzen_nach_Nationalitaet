@@ -1,0 +1,79 @@
+{
+  "title": "Tuberkulose-Inzidenzen nach Nationalität",
+  "description": "<p>Diese Veröffentlichung stellt einen Datensatz sowie einen interaktiven Bericht zur Verfügung, der den Vergleich ermöglicht zwischen den von der Weltgesundheitsorganisation (WHO) geschätzten Tuberkulose-Inzidenzen eines Herkunftslandes und der beobachteten Inzidenz derselben Staatsangehörigkeit in Deutschland.\nDer Datensatz und der interaktive Bericht wurden im Rahmen eines wissenschaftlichen Projekts erstellt und ergänzen die zugehörige Publikation, um einen explorativen Vergleich der Inzidenzen für verschiedene Staatsangehörigkeiten und Zeiträume zu ermöglichen.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "language": "deu",
+  "communities": [
+    {
+      "identifier": "robertkochinstitut"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Helmrich, Maria",
+      "affiliation": "Robert Koch-Institut"
+    },
+    {
+      "name": "Domaszewska, Teresa",
+      "affiliation": "Robert Koch-Institut"
+    },
+    {
+      "name": "Hauer, Barbara",
+      "affiliation": "Robert Koch-Institut"
+    },
+    {
+      "name": "Kröger, Stefan",
+      "affiliation": "Robert Koch-Institut"
+    }
+  ],
+  "contributors": [],
+  "keywords": [
+    "Tuberkulose",
+    "Tuberculosis",
+    "Surveillance",
+    "Infektionsschutzgesetz",
+    "IfSG",
+    "Screening",
+    "Epidemiology",
+    "Epidemiologie",
+    "Migration",
+    "Recommended guidelines",
+    "Leitlinienempfehlung",
+    "Prevention",
+    "Prävention",
+    "Risk of disease",
+    "Erkrankungsrisiko",
+    "Deutschland",
+    "Germany",
+    "Open Data",
+    "Offene Daten",
+    "Bevölkerungsdaten",
+    "Population statistics",
+    "RKI"
+  ],
+  "subjects": [],
+  "publication_date": "2026-12-29",
+  "version": "2026-12-29",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/robert-koch-institut/Tuberkulose-Inzidenzen_nach_Nationalitaet",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://robert-koch-institut.github.io/Tuberkulose-Inzidenzen_nach_Nationalitaet",
+      "relation": "isDescribedBy",
+      "resource_type": "other"
+    }
+  ],
+  "dates": [
+    {
+      "start": "2026-12-29T10:59:26+01:00",
+      "end": "2026-12-29T10:59:26+01:00",
+      "type": "Created",
+      "description": "Date when the published data was created"
+    }
+  ]
+}
