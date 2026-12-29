@@ -2,7 +2,7 @@ name: OpenData Workflow for FAIR Data
 on:
   push:
     tags:
-      - '[0-9][0-9][0-9][0-9]-[0-1][0-9]-[0-3][0-9]'    # TODO: change this for software publications
+      - '[0-9][0-9][0-9][0-9]-[0-1][0-9]-[0-3][0-9]'
 
 jobs:
   build:
