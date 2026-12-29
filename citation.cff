@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+type: dataset
+title: Tuberkulose-Inzidenzen nach Nationalität
+abstract: "Diese Veröffentlichung stellt einen Datensatz sowie einen interaktiven\
+  \ Bericht zur Verfügung, der den Vergleich ermöglicht zwischen den von der Weltgesundheitsorganisation\
+  \ (WHO) geschätzten Tuberkulose-Inzidenzen eines Herkunftslandes und der beobachteten\
+  \ Inzidenz derselben Staatsangehörigkeit in Deutschland.\r\nDer Datensatz und der\
+  \ interaktive Bericht wurden im Rahmen eines wissenschaftlichen Projekts erstellt\
+  \ und ergänzen die zugehörige Publikation, um einen explorativen Vergleich der Inzidenzen\
+  \ für verschiedene Staatsangehörigkeiten und Zeiträume zu ermöglichen."
+date-released: '2026-12-29'
+keywords:
+  - Tuberkulose
+  - Tuberculosis
+  - Surveillance
+  - Infektionsschutzgesetz
+  - IfSG
+  - Screening
+  - Epidemiology
+  - Epidemiologie
+  - Migration
+  - Recommended guidelines
+  - Leitlinienempfehlung
+  - Prevention
+  - Prävention
+  - Risk of disease
+  - Erkrankungsrisiko
+  - Deutschland
+  - Germany
+  - Open Data
+  - Offene Daten
+  - Bevölkerungsdaten
+  - Population statistics
+  - RKI
+message: Cite me!
+url: https://robert-koch-institut.github.io/Tuberkulose-Inzidenzen_nach_Nationalitaet
+license: CC-BY-4.0
+doi: 10.5281/zenodo.20506159
+version: '2026-12-29'
+authors:
+  - family-names: Helmrich
+    given-names: Maria
+    affiliation: Robert Koch-Institut | Fachgebiet 36
+  - family-names: Domaszewska
+    given-names: Teresa
+    affiliation: Robert Koch-Institut | Fachgebiet 36
+  - family-names: Hauer
+    given-names: Barbara
+    affiliation: Robert Koch-Institut | Fachgebiet 36
+  - family-names: Kröger
+    given-names: Stefan
+    affiliation: Robert Koch-Institut | Fachgebiet 36

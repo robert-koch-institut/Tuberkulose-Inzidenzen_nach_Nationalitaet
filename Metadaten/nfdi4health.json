@@ -1,0 +1,216 @@
+{
+  "resource": {
+    "classification": {
+      "type": "Dataset"
+    },
+    "descriptions": [
+      {
+        "language": "DE (German)",
+        "text": "Diese Veröffentlichung stellt einen Datensatz sowie einen interaktiven Bericht zur Verfügung, der den Vergleich ermöglicht zwischen den von der Weltgesundheitsorganisation (WHO) geschätzten Tuberkulose-Inzidenzen eines Herkunftslandes und der beobachteten Inzidenz derselben Staatsangehörigkeit in Deutschland.\r\nDer Datensatz und der interaktive Bericht wurden im Rahmen eines wissenschaftlichen Projekts erstellt und ergänzen die zugehörige Publikation, um einen explorativen Vergleich der Inzidenzen für verschiedene Staatsangehörigkeiten und Zeiträume zu ermöglichen."
+      },
+      {
+        "language": "EN (English)",
+        "text": "This publication provides a dataset and an interactive report that allow for a comparison of the tuberculosis incidence rates estimated by the World Health Organization (WHO) for a country of origin with the observed incidence among individuals of the same nationality living in Germany.\r\nThe dataset and interactive report were created as part of a scientific project and supplement the accompanying publication to enable an exploratory comparison of incidence rates for different nationalities and time periods."
+      }
+    ],
+    "titles": [
+      {
+        "language": "DE (German)",
+        "text": "Tuberkulose-Inzidenzen nach Nationalität"
+      },
+      {
+        "language": "EN (English)",
+        "text": "Tuberculosis incidences by nationality"
+      }
+    ],
+    "ids": [
+      {
+        "identifier": "10.5281/zenodo.20506159",
+        "typeGeneral": "Dataset",
+        "relationType": "A references B",
+        "scheme": "DOI"
+      },
+      {
+        "identifier": "https://github.com/robert-koch-institut/Tuberkulose-Inzidenzen_nach_Nationalitaet",
+        "typeGeneral": "Dataset",
+        "relationType": "A references B",
+        "scheme": "URL"
+      }
+    ],
+    "provenance": {
+      "dataSource": "Automatically uploaded: Other"
+    },
+    "keywords": [
+      {
+        "label": "Tuberkulose",
+        "code": "http://id.nlm.nih.gov/mesh/D014376"
+      },
+      {
+        "label": "Tuberculosis",
+        "code": "http://id.nlm.nih.gov/mesh/D014376"
+      },
+      {
+        "label": "Surveillance",
+        "code": "Q000453"
+      },
+      {
+        "label": "Infektionsschutzgesetz"
+      },
+      {
+        "label": "IfSG"
+      },
+      {
+        "label": "Screening"
+      },
+      {
+        "label": "Epidemiology",
+        "code": "http://id.nlm.nih.gov/mesh/D004813"
+      },
+      {
+        "label": "Epidemiologie",
+        "code": "http://id.nlm.nih.gov/mesh/D004813"
+      },
+      {
+        "label": "Migration"
+      },
+      {
+        "label": "Recommended guidelines"
+      },
+      {
+        "label": "Leitlinienempfehlung"
+      },
+      {
+        "label": "Prevention",
+        "code": "Q000517"
+      },
+      {
+        "label": "Prävention",
+        "code": "Q000517"
+      },
+      {
+        "label": "Risk of disease"
+      },
+      {
+        "label": "Erkrankungsrisiko"
+      },
+      {
+        "label": "Deutschland",
+        "code": "http://id.nlm.nih.gov/mesh/D005858"
+      },
+      {
+        "label": "Germany",
+        "code": "http://id.nlm.nih.gov/mesh/D005858"
+      },
+      {
+        "label": "Open Data"
+      },
+      {
+        "label": "Offene Daten"
+      },
+      {
+        "label": "Bevölkerungsdaten"
+      },
+      {
+        "label": "Population statistics"
+      },
+      {
+        "label": "RKI"
+      }
+    ],
+    "languages": [
+      "DE (German)"
+    ],
+    "nonStudyDetails": {
+      "useRights": {
+        "confirmations": {
+          "authority": true,
+          "irrevocability": true,
+          "terms": true,
+          "supportByLicensing": true
+        },
+        "label": "CC BY 4.0 (Creative Commons Attribution 4.0 International)"
+      },
+      "version": "2026-12-29"
+    },
+    "webpage": "https://robert-koch-institut.github.io/Tuberkulose-Inzidenzen_nach_Nationalitaet",
+    "contributors": [
+      {
+        "nameType": "Personal",
+        "affiliations": [
+          {
+            "name": "Robert Koch-Institut",
+            "identifiers": [
+              {
+                "identifier": "01k5qnb77",
+                "scheme": "ROR"
+              }
+            ]
+          }
+        ],
+        "personal": {
+          "type": "Creator/Author",
+          "givenName": "Maria",
+          "familyName": "Helmrich"
+        }
+      },
+      {
+        "nameType": "Personal",
+        "affiliations": [
+          {
+            "name": "Robert Koch-Institut",
+            "identifiers": [
+              {
+                "identifier": "01k5qnb77",
+                "scheme": "ROR"
+              }
+            ]
+          }
+        ],
+        "personal": {
+          "type": "Creator/Author",
+          "givenName": "Teresa",
+          "familyName": "Domaszewska"
+        }
+      },
+      {
+        "nameType": "Personal",
+        "affiliations": [
+          {
+            "name": "Robert Koch-Institut",
+            "identifiers": [
+              {
+                "identifier": "01k5qnb77",
+                "scheme": "ROR"
+              }
+            ]
+          }
+        ],
+        "personal": {
+          "type": "Creator/Author",
+          "givenName": "Barbara",
+          "familyName": "Hauer"
+        }
+      },
+      {
+        "nameType": "Personal",
+        "affiliations": [
+          {
+            "name": "Robert Koch-Institut",
+            "identifiers": [
+              {
+                "identifier": "01k5qnb77",
+                "scheme": "ROR"
+              }
+            ]
+          }
+        ],
+        "personal": {
+          "type": "Creator/Author",
+          "givenName": "Stefan",
+          "familyName": "Kröger"
+        }
+      }
+    ],
+    "identifier": "nfdi4health-30883"
+  }
+}
