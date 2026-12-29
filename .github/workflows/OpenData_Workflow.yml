@@ -25,8 +25,8 @@ jobs:
       NFDI4HEALTH_ACTIVE: true
       NFDI4HEALTH_METADATA_PATH: Metadaten/nfdi4health.json
       
-      #Build Open Data Website
-      WEBSITE_ACTIVE: true
+      #Build Open Data Website -> no, use other Github Action to deploy interactive report
+      WEBSITE_ACTIVE: false
 
       #Update Github Details
       GITHUB_DETAILS_ACTIVE: true
